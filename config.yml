@@ -55,8 +55,15 @@ links:
 #       title: "Saul Sambono's Secret Sauce - Monthly Newsletter"
 #       target: "_self"
   - link:
+      icon: "fa-regular fa-headphones"
+      text: "Listen to the frank_Blitz EP Preview Now"
+      url: "https://audiomack.com/frank-blitz/album/retrospective-preview"
+      title: "AudioMack"
+      alt: "Preview of 'Retrospective' EP by frank_Blitz on AudioMack"
+      target: "_blank"
+  - link:
       icon: "fa-brands fa-bluesky"
-      text: "The Salamandre85 on BlueSky"
+      text: "Follow Saul on BlueSky"
       url: "https://bsky.app/profile/salamandre85.bsky.social"
       title: "Salamandre85's BlueSky"
       alt: "Salamandre85's BlueSky"
@@ -79,8 +86,8 @@ links:
       icon: "fa-brands fa-soundcloud"
       text: "Music Demos & Sonic Experiments"
       url: "https://audiomack.com/frank-blitz"
-      title: "Soundcloud"
-      alt: "frank_Blitz on Soundcloud"
+      title: "AudioMack"
+      alt: "frank_Blitz on AudioMack"
       target: "_blank"
   - link:
       icon: "fa-brands fa-instagram"
@@ -102,6 +109,13 @@ links:
       url: "https://www.instagram.com/alt.saulcreates/"
       title: "Instagram"
       alt: "Salamandre85's Instagram"
+      target: "_blank"
+  - link:
+      icon: "fa-solid fa-circle-dollar-to-slot"
+      text: "Feel like buying me a coffee?"
+      url: "https://www.paypal.com/paypalme/salamandre85/5.60AUD"
+      title: "Buy me a coffee?"
+      alt: "Tip jar icon linking to PayPal with a default value of $5.60 AUD (the current price of espresso coffee with soy milk)"
       target: "_blank"
 
   
@@ -138,6 +152,12 @@ socials:
       alt: "Strongman Sadman's Instagram"
       target: "_blank"
   - social:
+      icon: "fa-solid fa-circle-dollar-to-slot"
+      url: "https://www.paypal.com/paypalme/salamandre85/5.60AUD"
+      title: "Buy me a coffee?"
+      alt: "Tip jar icon linking to PayPal with a default value of $5.60 AUD (the current price of espresso coffee with soy milk)"
+      target: "_blank"
+  - social:
       icon: "fa-solid fa-envelope"
       url: "mailto:contact@saulsambono.info"
       title: "Email: contact@saulsambono.info"
@@ -154,4 +174,4 @@ acknowledgement:
 # Footer copyright message
 # Linkyee is a 100% free, open-source project—feel free to modify the copyright message as you like. :)
 copyright: >
-  © 2025  <a href="https://saulsambono.info" target="_blank">Saul Sambono</a>. Powered by <a href="https://github.com/ZhgChgLi/linkyee" target="_blank">linkyee</a>
+  © 2026  <a href="https://saulsambono.info" target="_blank">Saul Sambono</a>. Powered by <a href="https://github.com/ZhgChgLi/linkyee" target="_blank">linkyee</a>
